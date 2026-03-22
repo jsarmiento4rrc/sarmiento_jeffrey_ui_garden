@@ -1,6 +1,6 @@
 export interface ImgProps {
-    src?: string;
-    alt?: string;
-    backgroundColor?: string;
-    disabled?: boolean;
+  src?: string;
+  alt?: string;
+  backgroundColor?: string;
+  disabled?: boolean;
 }

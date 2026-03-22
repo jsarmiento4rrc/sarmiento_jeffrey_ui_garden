@@ -1,7 +1,7 @@
-import React from 'react';
+import React from "react";
 
 export interface TableRowProps {
-    children?: React.ReactNode;
-    backgroundColor?: string;
-    disabled?: boolean;
+  children?: React.ReactNode;
+  backgroundColor?: string;
+  disabled?: boolean;
 }

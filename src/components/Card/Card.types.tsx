@@ -1,6 +1,6 @@
 export interface CardProps {
-    title?: string;
-    content?: string;
-    backgroundColor?: string;
-    disabled?: boolean;
+  title?: string;
+  content?: string;
+  backgroundColor?: string;
+  disabled?: boolean;
 }
