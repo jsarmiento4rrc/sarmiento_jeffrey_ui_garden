@@ -34,3 +34,5 @@ const Button: React.FC<ButtonProps> = ({
 };
 
 export default Button;
+
+const x = 20;
